@@ -18,7 +18,7 @@ The analysis uses the following tables:
 - `Customers`
 - `Orders`
 
-The tables are connected using primary and foreign key relationships.
+The tables are connected using primary key and foreign key relationships.
 
 ## Business Questions
 
@@ -28,11 +28,11 @@ The tables are connected using primary and foreign key relationships.
 - What orders were placed in November 2023?
 - What is the total stock of books?
 - Which is the most expensive book?
-- Which orders contain more than one quantity?
+- Which orders contain more than one book?
 - Which orders have a total amount greater than $20?
 - What genres are available?
 - Which book has the lowest stock?
-- What is the total revenue generated from orders?
+- What is the total revenue generated from all orders?
 - How many books were sold in each genre?
 - What is the average price of Fantasy books?
 - Which customers have placed at least two orders?
@@ -48,7 +48,7 @@ The tables are connected using primary and foreign key relationships.
 ### Book Analysis
 
 - Filtered books by genre
-- Identified books published after a specific year
+- Identified books published after 1950
 - Found the most expensive and lowest-stock books
 - Calculated average book prices
 - Identified the top 3 most expensive Fantasy books
@@ -99,7 +99,6 @@ The tables are connected using primary and foreign key relationships.
 - Aggregate Functions
 - Primary Keys
 - Foreign Keys
-- Subqueries
 - Data Aggregation
 
 ## Key Skills Demonstrated
@@ -117,7 +116,9 @@ The tables are connected using primary and foreign key relationships.
 ## Project Files
 
 - `last satis dhsawlw pg project.sql` — PostgreSQL queries used for the online bookstore analysis
-- `SQL_Resume_Project-main` — Dataset used for the analysis
+- `books.csv` — Book information
+- `customers.csv` — Customer information
+- `orders.csv` — Order information
 
 ## Project Structure
 
@@ -126,4 +127,6 @@ online-bookstore-sql-analysis/
 │
 ├── README.md
 ├── last satis dhsawlw pg project.sql
-└── SQL_Resume_Project-main
+├── books.csv
+├── customers.csv
+└── orders.csv
